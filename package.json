@@ -1,0 +1,27 @@
+{
+  "name": "@kites-dev/aiwebsitedirectory-mcp",
+  "version": "1.0.0",
+  "description": "Model Context Protocol (MCP) server for AIWebsiteDirectory.com — search and filter 200+ verified AI tools scored on a 6-factor originality rubric.",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "aiwebsitedirectory-mcp": "./index.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-tools",
+    "ai-directory",
+    "claude",
+    "cursor"
+  ],
+  "homepage": "https://aiwebsitedirectory.com/api-docs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kites-dev/aiwebsitedirectory-mcp.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
